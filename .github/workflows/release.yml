@@ -5,14 +5,13 @@ on:
 
 env:
   PACKAGE_NAME: adjerry91.vrcft.templates
+  packagePath: Packages/adjerry91.vrcft.templates
 
 jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    env:
-      packagePath: Packages/${{ env.PACKAGE_NAME }}
     steps:
       - name: Checkout
         uses: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
