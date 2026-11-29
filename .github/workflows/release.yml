@@ -37,6 +37,8 @@ jobs:
       # Checkout Local Repository
       - name: Checkout
         uses: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
+        with:
+          fetch-depth: 0
 
       # Get the Package version based on the package.json file
       - name: Get Version
@@ -65,7 +67,7 @@ jobs:
       
       # Build a list of .meta files for future use
       - name: Track Package Meta Files
-        run: find "${{ env.packagePath }}/" -name \*.meta >> metaList
+        run: find "${{ env.packagePath }}" -name "*.meta" >> metaList
       
       # Make a UnityPackage version of the Package for release
       - name: Create UnityPackage
