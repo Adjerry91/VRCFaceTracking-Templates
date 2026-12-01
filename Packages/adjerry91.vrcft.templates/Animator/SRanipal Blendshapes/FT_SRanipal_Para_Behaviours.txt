@@ -3,7 +3,7 @@
   "targetMode": "ApplyToBlendshape",
   "outputParameterName": "NewParameter1",
   "targetBlendSetName": "",
-  "targetBlendshapeName": "JawOpen",
+  "targetBlendshapeName": "Jaw_Open",
   "weightBlendSetName": "LimitsDisabled",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
@@ -17,7 +17,7 @@
   "targetMode": "ApplyToBlendshape",
   "outputParameterName": "NewParameter1",
   "targetBlendSetName": "",
-  "targetBlendshapeName": "JawOpen",
+  "targetBlendshapeName": "Jaw_Open",
   "weightBlendSetName": "LimitsEnabled",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
@@ -32,7 +32,7 @@
   "outputParameterName": "",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Mouth_Ape_Shape",
-  "weightBlendSetName": "Blended",
+  "weightBlendSetName": "SRanipal",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -71,24 +71,10 @@
 {
   "version": 2,
   "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Cheek_Puff",
-  "weightBlendSetName": "Blended",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(CheekSuckLeft + CheekSuckRight) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
   "outputParameterName": "NewParameter23",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Mouth_Smile_Right",
-  "weightBlendSetName": "Blended",
+  "weightBlendSetName": "SRanipal",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -102,7 +88,7 @@
   "outputParameterName": "NewParameter22",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Mouth_Smile_Left",
-  "weightBlendSetName": "Blended",
+  "weightBlendSetName": "SRanipal",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -141,20 +127,6 @@
 {
   "version": 2,
   "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "NewParameter9",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Mouth_Pout",
-  "weightBlendSetName": "LimitsDisabled",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(LipPuckerUpperRight + LipPuckerUpperLeft + LipPuckerLowerRight + LipPuckerLowerLeft) / 4"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
   "outputParameterName": "NewParameter32",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Mouth_Pout",
@@ -169,48 +141,6 @@
 {
   "version": 2,
   "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "NewParameter26",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Mouth_Upper_Overturn",
-  "weightBlendSetName": "Blended",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(LipFunnelUpperLeft + LipFunnelUpperRight) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Mouth_Lower_Overturn",
-  "weightBlendSetName": "Blended",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(LipFunnelLowerLeft + LipFunnelLowerRight) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "NewParameter33",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Mouth_Upper_Inside",
-  "weightBlendSetName": "LimitsDisabled",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(LipSuckUpperRight + LipSuckUpperLeft) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
   "outputParameterName": "NewParameter33",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Mouth_Upper_Inside",
@@ -220,20 +150,6 @@
   "inputInverted": [],
   "combineMode": "Custom",
   "customExpression": "((LipSuckUpperRight + LipSuckUpperLeft) / 2) * (1 - MouthClosed / 3)"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "NewParameter34",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Mouth_Lower_Inside",
-  "weightBlendSetName": "LimitsDisabled",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(LipSuckLowerRight + LipSuckLowerLeft) / 2"
 }
 
 {
@@ -367,22 +283,8 @@
   "targetMode": "ApplyToBlendshape",
   "outputParameterName": "",
   "targetBlendSetName": "",
-  "targetBlendshapeName": "Eye_Right_Constrict",
-  "weightBlendSetName": "Blended",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(EyeDilationLeft + EyeDilationRight) / 2 - (EyeConstrictLeft + EyeConstrictRight) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Eye_Right_Constrict",
-  "weightBlendSetName": "Emulation",
+  "targetBlendshapeName": "Eye_Right_Dilation",
+  "weightBlendSetName": "EmulationEnabled",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -396,21 +298,7 @@
   "outputParameterName": "",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Eye_Left_Dilation",
-  "weightBlendSetName": "Blended",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(EyeDilationLeft + EyeDilationRight) / 2 - (EyeConstrictLeft + EyeConstrictRight) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Eye_Left_Dilation",
-  "weightBlendSetName": "Emulation",
+  "weightBlendSetName": "EmulationEnabled",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -424,35 +312,7 @@
   "outputParameterName": "",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Eye_Right_Constrict",
-  "weightBlendSetName": "Blended",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(EyeConstrictLeft + EyeConstrictRight) / 2 - (EyeDilationLeft + EyeDilationRight) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Eye_Left_Constrict",
-  "weightBlendSetName": "Blended",
-  "inputTrackingKeys": [],
-  "inputTrackingKeyNames": [],
-  "inputInverted": [],
-  "combineMode": "Custom",
-  "customExpression": "(EyeConstrictLeft + EyeConstrictRight) / 2 - (EyeDilationLeft + EyeDilationRight) / 2"
-}
-
-{
-  "version": 2,
-  "targetMode": "ApplyToBlendshape",
-  "outputParameterName": "",
-  "targetBlendSetName": "",
-  "targetBlendshapeName": "Eye_Right_Constrict",
-  "weightBlendSetName": "Emulation",
+  "weightBlendSetName": "EmulationEnabled",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -466,7 +326,7 @@
   "outputParameterName": "",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Eye_Left_Constrict",
-  "weightBlendSetName": "Emulation",
+  "weightBlendSetName": "EmulationEnabled",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -480,7 +340,7 @@
   "outputParameterName": "",
   "targetBlendSetName": "Tongue_UpLeft_Morph",
   "targetBlendshapeName": "Tongue_UpLeft_Morph",
-  "weightBlendSetName": "Corrective",
+  "weightBlendSetName": "SRanipal",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -494,7 +354,7 @@
   "outputParameterName": "Tongue_UpRight_Morph",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Tongue_UpRight_Moprh",
-  "weightBlendSetName": "Corrective",
+  "weightBlendSetName": "SRanipal",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -508,7 +368,7 @@
   "outputParameterName": "",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Tongue_DownLeft_Morph",
-  "weightBlendSetName": "Corrective",
+  "weightBlendSetName": "SRanipal",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],
@@ -522,7 +382,7 @@
   "outputParameterName": "",
   "targetBlendSetName": "",
   "targetBlendshapeName": "Tongue_DownRight_Morph",
-  "weightBlendSetName": "Corrective",
+  "weightBlendSetName": "SRanipal",
   "inputTrackingKeys": [],
   "inputTrackingKeyNames": [],
   "inputInverted": [],

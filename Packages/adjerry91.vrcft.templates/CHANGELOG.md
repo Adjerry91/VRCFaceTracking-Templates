@@ -1,5 +1,9 @@
 # Changelog
 
+## [8.0.0-beta.2] - 2026-11-25
+- Add disable avatar descriptor eye bone rotation
+- Update for non-facetracking support
+
 ## [8.0.0-beta.1] - 2026-11-25
 - Native VRChat Face Tracking
 	- Debug panel
