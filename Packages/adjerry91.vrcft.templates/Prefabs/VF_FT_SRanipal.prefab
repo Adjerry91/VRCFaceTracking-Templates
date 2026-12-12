@@ -1314,177 +1314,46 @@ MonoBehaviour:
           - 1
           - 1
         faceTrackingParameterBehaviors:
-        - targetMode: 2
-          outputParameterName: NewParameter1
+        - targetMode: 0
+          outputParameterName: FT/EyeRightX
           targetBlendSetName: 
-          targetBlendshapeName: Jaw_Open
-          weightBlendSetName: LimitsDisabled
+          targetBlendshapeName: 
+          weightBlendSetName: 
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: JawOpen * (1 - MouthClosed)
-        - targetMode: 2
-          outputParameterName: NewParameter1
+          customExpression: EyeLookOutRight-EyeLookInRight
+        - targetMode: 0
+          outputParameterName: FT/EyeLeftX
           targetBlendSetName: 
-          targetBlendshapeName: Jaw_Open
-          weightBlendSetName: LimitsEnabled
+          targetBlendshapeName: 
+          weightBlendSetName: 
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: JawOpen * (1 - MouthClosed) + TongueOut / 4 * (1 - JawOpen)
-        - targetMode: 2
-          outputParameterName: 
+          customExpression: EyeLookInLeft-EyeLookOutLeft
+        - targetMode: 0
+          outputParameterName: FT/EyeRightY
           targetBlendSetName: 
-          targetBlendshapeName: Mouth_Ape_Shape
-          weightBlendSetName: SRanipal
+          targetBlendshapeName: 
+          weightBlendSetName: 
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: MouthClosed * JawOpen
-        - targetMode: 2
-          outputParameterName: NewParameter3
+          customExpression: EyeLookUpRight-EyeLookDownRight
+        - targetMode: 0
+          outputParameterName: FT/EyeLeftY
           targetBlendSetName: 
-          targetBlendshapeName: Jaw_Right
-          weightBlendSetName: LimitsEnabled
+          targetBlendshapeName: 
+          weightBlendSetName: 
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: JawRight * (1 - abs((MouthUpperRight + MouthLowerRight
-            - MouthUpperLeft - MouthLowerLeft) / 4))
-        - targetMode: 2
-          outputParameterName: NewParameter2
-          targetBlendSetName: 
-          targetBlendshapeName: Jaw_Left
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: JawLeft * (1 - abs((MouthUpperRight + MouthLowerRight
-            - MouthUpperLeft - MouthLowerLeft) / 4))
-        - targetMode: 2
-          outputParameterName: NewParameter23
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Smile_Right
-          weightBlendSetName: SRanipal
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullRight * 0.8 + MouthCornerSlantRight *
-            0.2
-        - targetMode: 2
-          outputParameterName: NewParameter22
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Smile_Left
-          weightBlendSetName: SRanipal
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullLeft * 0.8 + MouthCornerSlantLeft * 0.2
-        - targetMode: 2
-          outputParameterName: NewParameter8
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Sad_Right
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthFrownRight * (1 - (MouthUpperRight + MouthLowerRight)
-            / 6)
-        - targetMode: 2
-          outputParameterName: NewParameter7
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Sad_Left
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthFrownLeft * (1 - (MouthUpperLeft + MouthLowerLeft)
-            / 6)
-        - targetMode: 2
-          outputParameterName: NewParameter32
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Pout
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: ((LipPuckerUpperRight + LipPuckerUpperLeft + LipPuckerLowerRight
-            + LipPuckerLowerLeft) / 4) * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
-            + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
-        - targetMode: 2
-          outputParameterName: NewParameter33
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Upper_Inside
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: ((LipSuckUpperRight + LipSuckUpperLeft) / 2) * (1 - MouthClosed
-            / 3)
-        - targetMode: 2
-          outputParameterName: NewParameter34
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Lower_Inside
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: ((LipSuckLowerRight + LipSuckLowerLeft) / 2) * (1 - MouthClosed
-            / 3)
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: Tongue_LongStep1
-          weightBlendSetName: LimitsDisabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: clamp( TongueOut, 0 , 0.5) * 2
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: Tongue_LongStep2
-          weightBlendSetName: LimitsDisabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2
-        - targetMode: 2
-          outputParameterName: NewParameter14
-          targetBlendSetName: 
-          targetBlendshapeName: Tongue_LongStep1
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: clamp( TongueOut, 0 , 0.5) * 2 * (1 - (LipFunnelUpperLeft
-            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: Tongue_LongStep2
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2 * (1 - (LipFunnelUpperLeft
-            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
+          customExpression: EyeLookUpLeft-EyeLookDownLeft
         - targetMode: 0
           outputParameterName: FT/EyeLidRight
           targetBlendSetName: 
@@ -1571,6 +1440,177 @@ MonoBehaviour:
             + MouthFrownRight) / 2'
         - targetMode: 2
           outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Jaw_Open
+          weightBlendSetName: LimitsDisabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: JawOpen * (1 - MouthClosed)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Jaw_Open
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: JawOpen * (1 - MouthClosed) + TongueOut / 4 * (1 - JawOpen)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Ape_Shape
+          weightBlendSetName: SRanipal
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: MouthClosed * JawOpen
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Jaw_Right
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: JawRight * (1 - abs((MouthUpperRight + MouthLowerRight
+            - MouthUpperLeft - MouthLowerLeft) / 4))
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Jaw_Left
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: JawLeft * (1 - abs((MouthUpperRight + MouthLowerRight
+            - MouthUpperLeft - MouthLowerLeft) / 4))
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Smile_Right
+          weightBlendSetName: SRanipal
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: MouthCornerPullRight * 0.8 + MouthCornerSlantRight *
+            0.2
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Smile_Left
+          weightBlendSetName: SRanipal
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: MouthCornerPullLeft * 0.8 + MouthCornerSlantLeft * 0.2
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Sad_Right
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: MouthFrownRight * (1 - (MouthUpperRight + MouthLowerRight)
+            / 6)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Sad_Left
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: MouthFrownLeft * (1 - (MouthUpperLeft + MouthLowerLeft)
+            / 6)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Pout
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: ((LipPuckerUpperRight + LipPuckerUpperLeft + LipPuckerLowerRight
+            + LipPuckerLowerLeft) / 4) * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
+            + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Upper_Inside
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: ((LipSuckUpperRight + LipSuckUpperLeft) / 2) * (1 - MouthClosed
+            / 3) * (1 - (MouthUpperUpRight + MouthUpperUpLeft) / 2)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Mouth_Lower_Inside
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: ((LipSuckLowerRight + LipSuckLowerLeft) / 2) * (1 - MouthClosed
+            / 3) * (1 - (MouthLowerDownRight + MouthLowerDownLeft) / 2)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Tongue_LongStep1
+          weightBlendSetName: LimitsDisabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: clamp( TongueOut, 0 , 0.5) * 2
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Tongue_LongStep2
+          weightBlendSetName: LimitsDisabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Tongue_LongStep1
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: clamp( TongueOut, 0 , 0.5) * 2 * (1 - (LipFunnelUpperLeft
+            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
+        - targetMode: 2
+          outputParameterName: 
+          targetBlendSetName: 
+          targetBlendshapeName: Tongue_LongStep2
+          weightBlendSetName: LimitsEnabled
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2 * (1 - (LipFunnelUpperLeft
+            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
+        - targetMode: 2
+          outputParameterName: 
           targetBlendSetName: Tongue_UpLeft_Morph
           targetBlendshapeName: Tongue_UpLeft_Morph
           weightBlendSetName: SRanipal
@@ -1609,47 +1649,6 @@ MonoBehaviour:
           inputInverted: 
           combineMode: 4
           customExpression: (TongueDown + TongueRight) / 2
-        - targetMode: 0
-          outputParameterName: FT/EyeLeftX
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeLookInLeft-EyeLookOutLeft
-        - targetMode: 0
-          outputParameterName: FT/EyeLeftY
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeLookUpLeft-EyeLookDownLeft
-        - targetMode: 0
-          outputParameterName: FT/EyeRightY
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 00000000
-          inputTrackingKeyNames:
-          - EyeLookOutRight
-          inputInverted: 00
-          combineMode: 4
-          customExpression: EyeLookUpRight-EyeLookDownRight
-        - targetMode: 0
-          outputParameterName: FT/EyeRightX
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeLookOutRight-EyeLookInRight
         visemeDampenMode: 2
         visemeDampenAmount: 0.5
         disableAvatarDescriptorEyeBoneRotation: 1

@@ -1,8 +1,15 @@
 # Changelog
 
+## [8.0.0-beta.3] - 2026-12-12
+- Fix FX_FT_States.controller transition bug
+- Clean up parameter behavoir templates 
+- Fix bug with MouthLeft and MouthRight on UE_TongueSteps and ARKit Prefabs
+- Add limits to LipSuckUpper and LipSuckLower
+
 ## [8.0.0-beta.2] - 2026-11-25
 - Add disable avatar descriptor eye bone rotation
-- Update for non-facetracking support
+- Update for non-facetracking support. Removed UserEyeTracking state condition.
+- Fix ARkit missing cheekPuff
 
 ## [8.0.0-beta.1] - 2026-11-25
 - Native VRChat Face Tracking

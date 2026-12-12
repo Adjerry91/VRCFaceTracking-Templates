@@ -183,8 +183,8 @@ MonoBehaviour:
           - 
           - 
           - MouthRight
-          - MouthRight
           - MouthLeft
+          - MouthRight
           - MouthLeft
           - 
           - 
@@ -1314,50 +1314,112 @@ MonoBehaviour:
           - 1
           - 1
         faceTrackingParameterBehaviors:
+        - targetMode: 0
+          outputParameterName: FT/EyeRightX
+          targetBlendSetName: 
+          targetBlendshapeName: 
+          weightBlendSetName: 
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: EyeLookOutRight-EyeLookInRight
+        - targetMode: 0
+          outputParameterName: FT/EyeLeftX
+          targetBlendSetName: 
+          targetBlendshapeName: 
+          weightBlendSetName: 
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: EyeLookInLeft-EyeLookOutLeft
+        - targetMode: 0
+          outputParameterName: FT/EyeRightY
+          targetBlendSetName: 
+          targetBlendshapeName: 
+          weightBlendSetName: 
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: EyeLookUpRight-EyeLookDownRight
+        - targetMode: 0
+          outputParameterName: FT/EyeLeftY
+          targetBlendSetName: 
+          targetBlendshapeName: 
+          weightBlendSetName: 
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: EyeLookUpLeft-EyeLookDownLeft
+        - targetMode: 0
+          outputParameterName: FT/EyeLidRight
+          targetBlendSetName: 
+          targetBlendshapeName: EyeClosedRight
+          weightBlendSetName: EyeClosedCompensation
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: 0.75 - 0.75 * EyeClosedRight + 0.25 * EyeWideRight
+        - targetMode: 0
+          outputParameterName: FT/EyeLidLeft
+          targetBlendSetName: 
+          targetBlendshapeName: EyeClosedLeft
+          weightBlendSetName: EyeClosedCompensation
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: 0.75 - 0.75 * EyeClosedLeft + 0.25 * EyeWideLeft
+        - targetMode: 0
+          outputParameterName: FT/EyeSquintRight
+          targetBlendSetName: 
+          targetBlendshapeName: 
+          weightBlendSetName: 
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: EyeSquintRight
+        - targetMode: 0
+          outputParameterName: FT/EyeSquintLeft
+          targetBlendSetName: 
+          targetBlendshapeName: 
+          weightBlendSetName: 
+          inputTrackingKeys: 
+          inputTrackingKeyNames: []
+          inputInverted: 
+          combineMode: 4
+          customExpression: EyeSquintLeft
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 
-          targetBlendshapeName: TongueOutStep1
-          weightBlendSetName: LimitsDisabled
+          targetBlendshapeName: EyeDilation
+          weightBlendSetName: EmulationEnabled
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: clamp( TongueOut, 0 , 0.5) * 2
-        - targetMode: 2
-          outputParameterName: NewParameter14
-          targetBlendSetName: 
-          targetBlendshapeName: TongueOutStep1
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: clamp( TongueOut, 0 , 0.5) * 2 * (1 - (LipFunnelUpperLeft
-            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
+          customExpression: (MouthFrownLeft + MouthFrownRight) / 2 - (EyeWideLeft
+            + EyeWideRight) / 2 + (EyeDilationLeft + EyeDilationRight) / 2 - (EyeConstrictLeft
+            + EyeConstrictRight) / 2
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 
-          targetBlendshapeName: TongueOutStep2
-          weightBlendSetName: LimitsDisabled
+          targetBlendshapeName: EyeConstrict
+          weightBlendSetName: EmulationEnabled
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2
+          customExpression: ' (EyeWideLeft + EyeWideRight) / 2 - (MouthFrownLeft
+            + MouthFrownRight) / 2 + (EyeDilationLeft + EyeDilationRight) / 2 - (EyeConstrictLeft
+            + EyeConstrictRight) / 2'
         - targetMode: 2
           outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: TongueOutStep2
-          weightBlendSetName: LimitsEnabled
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2 * (1 - (LipFunnelUpperLeft
-            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
-        - targetMode: 2
-          outputParameterName: NewParameter27
           targetBlendSetName: 
           targetBlendshapeName: BrowInnerUp
           weightBlendSetName: EmulationEnabled
@@ -1391,7 +1453,7 @@ MonoBehaviour:
             / 2 + (BrowInnerUpLeft + BrowInnerUpRight ) / 2) * (EyeClosedLeft + EyeClosedRight)
             / 2
         - targetMode: 2
-          outputParameterName: NewParameter19
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: BrowDownRight
           weightBlendSetName: EmulationDisabled
@@ -1401,7 +1463,7 @@ MonoBehaviour:
           combineMode: 4
           customExpression: BrowLowererRight * 0.75 + BrowPinchRight * 0.25
         - targetMode: 2
-          outputParameterName: NewParameter18
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: BrowDownLeft
           weightBlendSetName: EmulationDisabled
@@ -1411,7 +1473,7 @@ MonoBehaviour:
           combineMode: 4
           customExpression: BrowLowererLeft * 0.75 + BrowPinchLeft * 0.25
         - targetMode: 2
-          outputParameterName: NewParameter29
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: BrowDownRight
           weightBlendSetName: EmulationEnabled
@@ -1422,7 +1484,7 @@ MonoBehaviour:
           customExpression: (NoseSneerLeft + NoseSneerRight) / 2 + MouthRaiserLower
             + BrowLowererRight * 0.75 + BrowPinchRight * 0.25
         - targetMode: 2
-          outputParameterName: NewParameter28
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: BrowDownLeft
           weightBlendSetName: EmulationEnabled
@@ -1475,7 +1537,7 @@ MonoBehaviour:
           customExpression: (MouthRaiserLower + (NoseSneerLeft + NoseSneerRight)
             / 2 + BrowLowererLeft * 0.75 + BrowPinchLeft * 0.25) * EyeClosedLeft
         - targetMode: 2
-          outputParameterName: NewParameter27
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: BrowOuterUpRight
           weightBlendSetName: EmulationEnabled
@@ -1485,7 +1547,7 @@ MonoBehaviour:
           combineMode: 4
           customExpression: EyeWideRight / 3 + BrowOuterUpRight
         - targetMode: 2
-          outputParameterName: NewParameter28
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: BrowOuterUpLeft
           weightBlendSetName: EmulationEnabled
@@ -1535,7 +1597,7 @@ MonoBehaviour:
           combineMode: 4
           customExpression: (EyeWideLeft  / 3 + BrowOuterUpLeft) * EyeClosedLeft
         - targetMode: 2
-          outputParameterName: NewParameter1
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: JawOpen
           weightBlendSetName: LimitsEnabled
@@ -1545,7 +1607,7 @@ MonoBehaviour:
           combineMode: 4
           customExpression: JawOpen + TongueOut / 4 * (1 - JawOpen)
         - targetMode: 2
-          outputParameterName: NewParameter3
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: JawRight
           weightBlendSetName: LimitsEnabled
@@ -1556,7 +1618,7 @@ MonoBehaviour:
           customExpression: JawRight * (1 - abs((MouthUpperRight + MouthLowerRight
             - MouthUpperLeft - MouthLowerLeft) / 4))
         - targetMode: 2
-          outputParameterName: NewParameter2
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: JawLeft
           weightBlendSetName: LimitsEnabled
@@ -1567,7 +1629,7 @@ MonoBehaviour:
           customExpression: JawLeft * (1 - abs((MouthUpperRight + MouthLowerRight
             - MouthUpperLeft - MouthLowerLeft) / 4))
         - targetMode: 2
-          outputParameterName: NewParameter5
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthUpperUpRight
           weightBlendSetName: LimitsEnabled
@@ -1578,7 +1640,7 @@ MonoBehaviour:
           customExpression: MouthUpperUpRight * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
             + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
         - targetMode: 2
-          outputParameterName: NewParameter4
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthUpperUpLeft
           weightBlendSetName: LimitsEnabled
@@ -1589,7 +1651,7 @@ MonoBehaviour:
           customExpression: MouthUpperUpLeft * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
             + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
         - targetMode: 2
-          outputParameterName: NewParameter35
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthLowerDownRight
           weightBlendSetName: LimitsEnabled
@@ -1600,7 +1662,7 @@ MonoBehaviour:
           customExpression: MouthLowerDownRight * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
             + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
         - targetMode: 2
-          outputParameterName: NewParameter6
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthLowerDownLeft
           weightBlendSetName: LimitsEnabled
@@ -1611,7 +1673,7 @@ MonoBehaviour:
           customExpression: MouthLowerDownLeft * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
             + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
         - targetMode: 2
-          outputParameterName: NewParameter23
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthSmileRight
           weightBlendSetName: Unified Expressions
@@ -1622,7 +1684,7 @@ MonoBehaviour:
           customExpression: MouthCornerPullRight * 0.8 + MouthCornerSlantRight *
             0.2
         - targetMode: 2
-          outputParameterName: NewParameter22
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthSmileLeft
           weightBlendSetName: Unified Expressions
@@ -1632,7 +1694,7 @@ MonoBehaviour:
           combineMode: 4
           customExpression: MouthCornerPullLeft * 0.8 + MouthCornerSlantLeft * 0.2
         - targetMode: 2
-          outputParameterName: NewParameter8
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthFrownRight
           weightBlendSetName: LimitsEnabled
@@ -1643,7 +1705,7 @@ MonoBehaviour:
           customExpression: MouthFrownRight * (1 - (MouthUpperRight + MouthLowerRight)
             / 6)
         - targetMode: 2
-          outputParameterName: NewParameter7
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: MouthFrownLeft
           weightBlendSetName: LimitsEnabled
@@ -1654,7 +1716,7 @@ MonoBehaviour:
           customExpression: MouthFrownLeft * (1 - (MouthUpperLeft + MouthLowerLeft)
             / 6)
         - targetMode: 2
-          outputParameterName: NewParameter32
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: LipPucker
           weightBlendSetName: LimitsEnabled
@@ -1666,7 +1728,7 @@ MonoBehaviour:
             + LipPuckerLowerLeft) / 4) * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
             + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
         - targetMode: 2
-          outputParameterName: NewParameter33
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: LipSuckUpper
           weightBlendSetName: LimitsEnabled
@@ -1675,9 +1737,9 @@ MonoBehaviour:
           inputInverted: 
           combineMode: 4
           customExpression: ((LipSuckUpperRight + LipSuckUpperLeft) / 2) * (1 - MouthClosed
-            / 3)
+            / 3) * (1 - (MouthUpperUpRight + MouthUpperUpLeft) / 2)
         - targetMode: 2
-          outputParameterName: NewParameter34
+          outputParameterName: 
           targetBlendSetName: 
           targetBlendshapeName: LipSuckLower
           weightBlendSetName: LimitsEnabled
@@ -1686,71 +1748,49 @@ MonoBehaviour:
           inputInverted: 
           combineMode: 4
           customExpression: ((LipSuckLowerRight + LipSuckLowerLeft) / 2) * (1 - MouthClosed
-            / 3)
+            / 3) * (1 - (MouthLowerDownRight + MouthLowerDownLeft) / 2)
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 
-          targetBlendshapeName: EyeDilation
-          weightBlendSetName: EmulationEnabled
+          targetBlendshapeName: TongueOutStep1
+          weightBlendSetName: LimitsDisabled
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: (MouthFrownLeft + MouthFrownRight) / 2 - (EyeWideLeft
-            + EyeWideRight) / 2 + (EyeDilationLeft + EyeDilationRight) / 2 - (EyeConstrictLeft
-            + EyeConstrictRight) / 2
+          customExpression: clamp( TongueOut, 0 , 0.5) * 2
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 
-          targetBlendshapeName: EyeConstrict
-          weightBlendSetName: EmulationEnabled
+          targetBlendshapeName: TongueOutStep1
+          weightBlendSetName: LimitsEnabled
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: ' (EyeWideLeft + EyeWideRight) / 2 - (MouthFrownLeft
-            + MouthFrownRight) / 2 + (EyeDilationLeft + EyeDilationRight) / 2 - (EyeConstrictLeft
-            + EyeConstrictRight) / 2'
-        - targetMode: 0
-          outputParameterName: FT/EyeLidRight
+          customExpression: clamp( TongueOut, 0 , 0.5) * 2 * (1 - (LipFunnelUpperLeft
+            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
+        - targetMode: 2
+          outputParameterName: 
           targetBlendSetName: 
-          targetBlendshapeName: EyeClosedRight
-          weightBlendSetName: EyeClosedCompensation
+          targetBlendshapeName: TongueOutStep2
+          weightBlendSetName: LimitsDisabled
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: 0.75 - 0.75 * EyeClosedRight + 0.25 * EyeWideRight
-        - targetMode: 0
-          outputParameterName: FT/EyeLidLeft
+          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2
+        - targetMode: 2
+          outputParameterName: 
           targetBlendSetName: 
-          targetBlendshapeName: EyeClosedLeft
-          weightBlendSetName: EyeClosedCompensation
+          targetBlendshapeName: TongueOutStep2
+          weightBlendSetName: LimitsEnabled
           inputTrackingKeys: 
           inputTrackingKeyNames: []
           inputInverted: 
           combineMode: 4
-          customExpression: 0.75 - 0.75 * EyeClosedLeft + 0.25 * EyeWideLeft
-        - targetMode: 0
-          outputParameterName: FT/EyeSquintLeft
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeSquintLeft
-        - targetMode: 0
-          outputParameterName: FT/EyeSquintRight
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeSquintRight
+          customExpression: ( clamp( TongueOut, 0.5 , 1) - 0.5 ) * 2 * (1 - (LipFunnelUpperLeft
+            + LipFunnelUpperRight + LipFunnelLowerLeft + LipFunnelLowerRight) / 2.8)
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 
@@ -1791,47 +1831,6 @@ MonoBehaviour:
           inputInverted: 
           combineMode: 4
           customExpression: (TongueDown + TongueRight) / 2
-        - targetMode: 0
-          outputParameterName: FT/EyeLeftX
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeLookInLeft-EyeLookOutLeft
-        - targetMode: 0
-          outputParameterName: FT/EyeLeftY
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeLookUpLeft-EyeLookDownLeft
-        - targetMode: 0
-          outputParameterName: FT/EyeRightY
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 00000000
-          inputTrackingKeyNames:
-          - EyeLookOutRight
-          inputInverted: 00
-          combineMode: 4
-          customExpression: EyeLookUpRight-EyeLookDownRight
-        - targetMode: 0
-          outputParameterName: FT/EyeRightX
-          targetBlendSetName: 
-          targetBlendshapeName: 
-          weightBlendSetName: 
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: EyeLookOutRight-EyeLookInRight
         visemeDampenMode: 2
         visemeDampenAmount: 0.5
         disableAvatarDescriptorEyeBoneRotation: 1
