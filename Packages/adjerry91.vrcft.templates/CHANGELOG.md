@@ -1,5 +1,8 @@
 # Changelog
 
+## [8.0.0] - 2026-12-19
+- Offical release of native face tracking prefabs
+
 ## [8.0.0-beta.3] - 2026-12-12
 - Fix FX_FT_States.controller transition bug
 - Clean up parameter behavoir templates 
