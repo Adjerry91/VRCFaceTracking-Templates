@@ -1,18 +1,18 @@
 ## Overview
 
-[VRCFT](https://github.com/benaclejames/VRCFaceTracking) - Jerry's templates is a Unity package that uses [VRCFury](https://vrcfury.com/download)/[Modular Avatar](https://modular-avatar.nadena.dev/) prefabs that simply add face tracking animations and controllers to an avatar. When applied to an avatar will link [VRCFT](https://github.com/benaclejames/VRCFaceTracking) OSC communication to drive face tracking blendshapes on the avatar. 
+[VRCFT](https://github.com/benaclejames/VRCFaceTracking) - Jerry's templates is a Unity package that uses [VRCFury](https://vrcfury.com/download) that simply add face tracking animations and controllers to an avatar. When applied to an avatar will link [VRCFT](https://github.com/benaclejames/VRCFaceTracking) OSC communication to drive face tracking blendshapes on the avatar. 
 
 ## Requirements
 * ⚠️Avatar with [SRanipal](https://docs.vrcft.io/docs/v4.0/category/intermediate), [ARkit](https://arkit-face-blendshapes.com/), or [UnifiedExpressions](https://docs.vrcft.io/docs/tutorial-avatars/tutorial-avatars-extras/unified-blendshapes) face tracking blend shapes (Case Sensitive). ⚠️
    * See blendshapes [Face Tracking Conversion](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit) for each standard naming.
    * Blendshapes are __NOT__ related to the headset you are using.
 * Unity 2022
-* VRChat SDK 3.7.0+ 
+* VRChat SDK 3.10.6+
+* VRCFury 1.1529.0+
 * [VRCFaceTracking](https://docs.vrcft.io/docs/intro/getting-started) 
 * ⚠️ Face tracking animations are pointed to the ```Body``` skinned mesh render (Case Sensitive) ⚠️
    * If face tracking shapes are on a different skinned mesh render. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) in the detailed guide.
    * Rewrite feature is __NOT__ available on Modular Avatar prefabs.
-* ⚠️Do __NOT__ embed (copying out the animators) templates without VRCFury or modifiying animators in products. Embedding will break face tracking template support for future updates.⚠️
 
 ## Credit Requirement
 Products utilizing this project must include visible credit on their store or product page.\
@@ -21,14 +21,13 @@ Please include the following text and link:\
 
 ## Quick Setup Guide
 
-1. Add/Import [VRCFury](https://vrcfury.com/download) or [Modular Avatar](https://modular-avatar.nadena.dev/)
+1. Add/Import [VRCFury](https://vrcfury.com/download)
 2. Add/Import VRCFT Jerry's Templates from [Jerry's VRCFT Templates Listing](https://adjerry91.github.io/VRCFaceTracking-Templates/)
 3. Go to ```Packages/VRCFT - Jerry's Templates/Prefabs``` in Unity project window\
-![PrefabFolder](https://github.com/user-attachments/assets/0421d5d7-c237-46e1-82be-a6e05ef9a5d8)\
-   _Note - Prefix of the prefab "VF" is VRCFury and "MA" is Modular Avatar_\
+<img width="307" height="117" alt="Q01_Prefabs" src="https://github.com/user-attachments/assets/af574c63-c830-4999-98f7-e23351cb2d58" />\
    _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
 4. Add the corresponding face tracking prefab onto your avatar
-![Prefab](https://github.com/user-attachments/assets/5b48ab3d-5291-4cdc-ba60-718a12b32b5f)
+<img width="595" height="132" alt="Q02_Prefab_on_Avatar" src="https://github.com/user-attachments/assets/35567a77-c7e1-45b8-a977-77b363f3425f" />\
    * If not sure which standard shapes are being used, use the following [Face Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit?usp=sharing)
 5. Add ```FacialExpressionsDisabled``` and set to "FALSE" to the hand gestures transitions. The Prefab will NOT do this automatically. See detailed Wiki Guide for more information.
 
