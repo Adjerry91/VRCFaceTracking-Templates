@@ -23,13 +23,15 @@ Please include the following text and link:\
 
 1. Add/Import [VRCFury](https://vrcfury.com/download)
 2. Add/Import VRCFT Jerry's Templates from [Jerry's VRCFT Templates Listing](https://adjerry91.github.io/VRCFaceTracking-Templates/)
-3. Go to ```Packages/VRCFT - Jerry's Templates/Prefabs``` in Unity project window\
+3. Make sure eye/face face tracking is disabled in the avatar descriptor. The prefab will handle the face tracking.
+4. Go to ```Packages/VRCFT - Jerry's Templates/Prefabs``` in Unity project window\
 <img width="307" height="117" alt="Q01_Prefabs" src="https://github.com/user-attachments/assets/af574c63-c830-4999-98f7-e23351cb2d58" />\
-   _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._
-4. Add the corresponding face tracking prefab onto your avatar
+   _Note - There are two version of Unified Expressions template. Use normal one for TongueOut blend shape and use TongueSteps for TongueOutStep1 and TongueOutStep2 blend shapes._\
+   _Warning - Do not click auto-fill blendshapes_
+6. Add the corresponding face tracking prefab onto your avatar
 <img width="595" height="132" alt="Q02_Prefab_on_Avatar" src="https://github.com/user-attachments/assets/35567a77-c7e1-45b8-a977-77b363f3425f" />\
    * If not sure which standard shapes are being used, use the following [Face Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/118jo960co3Mgw8eREFVBsaJ7z0GtKNr52IB4Bz99VTA/edit?usp=sharing)
-5. Add ```FacialExpressionsDisabled``` and set to "FALSE" to the hand gestures transitions. The Prefab will NOT do this automatically. See detailed Wiki Guide for more information.
+7. Add ```FacialExpressionsDisabled``` and set to "FALSE" to the hand gestures transitions. The Prefab will NOT do this automatically. See detailed Wiki Guide for more information.
 
 ### See [Detailed Wiki guide](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup) for more detailed setup directions.
 
@@ -44,10 +46,6 @@ _Please note video guides can get out of date_
 ## Demos
 
 Avatars using face tracking templates are available at [Jerry's Mod](https://vrchat.com/home/launch?worldId=wrld_b24fbb7c-9369-4cff-9242-32a35d44a8e8)
-
-## Notes
-
-* All parameters are exposed on the template prefab. Do NOT use FT/v2/ parameters as these are the raw data coming from OSC and majority of them are floats that are not networked sync'd. Please use OSCm/Proxy/FT/v2 parameters when using in custom animations.
 
 ## Change Log
 [VRCFT - Jerry's Template Change Log](https://github.com/Adjerry91/VRCFaceTracking-Templates/blob/main/Packages/adjerry91.vrcft.templates/CHANGELOG.md)
