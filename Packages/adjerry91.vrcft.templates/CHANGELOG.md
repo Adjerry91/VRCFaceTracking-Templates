@@ -1,5 +1,9 @@
 # Changelog
 
+## [8.0.1] - 2026-12-20
+- Fix blend shape typo for Jaw_Forward in SRanipal Prefab
+- Fix blend shape typo for Tongue_UpRight_Morph in SRanipal Prefab
+
 ## [8.0.0] - 2026-12-19
 - Offical release of native face tracking prefabs
 
