@@ -2,6 +2,7 @@
 
 ## [8.0.2] - 2026-12-20
 - Correct UE brow mappings
+- Change ARkit to ARKit for consistency
 
 ## [8.0.1] - 2026-12-20
 - Fix blend shape typo for Jaw_Forward in SRanipal Prefab
