@@ -1,5 +1,9 @@
 # Changelog
 
+## [8.0.3] - 2026-12-24
+- Fix bug eye look sync
+- Add UserEyeTracking false scaler. VRChat goes to max value in the eye look which is undesirable. Will limit eye look by 50% from VRChat.
+
 ## [8.0.2] - 2026-12-20
 - Correct UE brow mappings
 - Change ARkit to ARKit for consistency
