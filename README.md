@@ -9,7 +9,7 @@
 * Unity 2022
 * VRChat SDK 3.10.6+
 * VRCFury 1.1529.0+
-* [VRCFaceTracking](https://docs.vrcft.io/docs/intro/getting-started) 
+* [VRCFaceTracking](https://docs.vrcft.io/docs/intro/getting-started) v6.0.0+
 * ⚠️ Face tracking animations are pointed to the ```Body``` skinned mesh render (Case Sensitive) ⚠️
    * If face tracking shapes are on a different skinned mesh render. See Additional Setup - [Non-Standard Mesh Names](https://github.com/Adjerry91/VRCFaceTracking-Templates/wiki/Face-Tracking-Template-Setup#additional-setup---non-standard-mesh-names) in the detailed guide.
 
