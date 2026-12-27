@@ -1,5 +1,9 @@
 # Changelog
 
+## [8.0.4] - 2026-12-27
+- Change mouth smile logic to directly from MouthCornerPull or MouthCornerSlant
+- Change to FacialExpressionsDisabled logic to save between worlds
+
 ## [8.0.3] - 2026-12-24
 - Fix bug eye look sync
 - Add UserEyeTracking false scaler. VRChat goes to max value in the eye look which is undesirable. Will limit eye look by 50% from VRChat.
