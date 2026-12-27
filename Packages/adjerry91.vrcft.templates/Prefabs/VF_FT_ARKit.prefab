@@ -186,10 +186,10 @@ MonoBehaviour:
           - mouthLeft
           - mouthRight
           - mouthLeft
-          - 
-          - 
-          - 
-          - 
+          - mouthSmileRight
+          - mouthSmileLeft
+          - mouthSmileRight
+          - mouthSmileLeft
           - 
           - 
           - mouthStretchRight
@@ -1540,27 +1540,6 @@ MonoBehaviour:
           combineMode: 4
           customExpression: MouthUpperUpLeft * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
             + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: mouthSmileRight
-          weightBlendSetName: ARKit
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullRight * 0.8 + MouthCornerSlantRight *
-            0.2
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: mouthSmileLeft
-          weightBlendSetName: ARKit
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullLeft * 0.8 + MouthCornerSlantLeft * 0.2
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 

@@ -186,10 +186,10 @@ MonoBehaviour:
           - MouthLeft
           - MouthRight
           - MouthLeft
-          - 
-          - 
-          - 
-          - 
+          - MouthSmileRight
+          - MouthSmileLeft
+          - MouthSmileRight
+          - MouthSmileLeft
           - 
           - 
           - MouthStretchRight
@@ -1672,27 +1672,6 @@ MonoBehaviour:
           combineMode: 4
           customExpression: MouthLowerDownLeft * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
             + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: MouthSmileRight
-          weightBlendSetName: Unified Expressions
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullRight * 0.8 + MouthCornerSlantRight *
-            0.2
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: MouthSmileLeft
-          weightBlendSetName: Unified Expressions
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullLeft * 0.8 + MouthCornerSlantLeft * 0.2
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 

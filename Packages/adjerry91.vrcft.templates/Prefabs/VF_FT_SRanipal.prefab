@@ -186,10 +186,10 @@ MonoBehaviour:
           - Mouth_Upper_Left
           - Mouth_Lower_Right
           - Mouth_Lower_Left
-          - 
-          - 
-          - 
-          - 
+          - Mouth_Smile_Right
+          - Mouth_Smile_Left
+          - Mouth_Smile_Right
+          - Mouth_Smile_Left
           - 
           - 
           - 
@@ -1490,27 +1490,6 @@ MonoBehaviour:
           combineMode: 4
           customExpression: JawLeft * (1 - abs((MouthUpperRight + MouthLowerRight
             - MouthUpperLeft - MouthLowerLeft) / 4))
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Smile_Right
-          weightBlendSetName: SRanipal
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullRight * 0.8 + MouthCornerSlantRight *
-            0.2
-        - targetMode: 2
-          outputParameterName: 
-          targetBlendSetName: 
-          targetBlendshapeName: Mouth_Smile_Left
-          weightBlendSetName: SRanipal
-          inputTrackingKeys: 
-          inputTrackingKeyNames: []
-          inputInverted: 
-          combineMode: 4
-          customExpression: MouthCornerPullLeft * 0.8 + MouthCornerSlantLeft * 0.2
         - targetMode: 2
           outputParameterName: 
           targetBlendSetName: 
