@@ -183,7 +183,7 @@ MonoBehaviour:
     saved: 0
     hasExplicitDefaultValue: 1
     m_overrideAnimatorDefaults: 0
-  - nameOrPrefix: FaceTrackingEmulation
+  - nameOrPrefix: FT/Settings/BrowEmulation
     remapTo: 
     internalParameter: 0
     isPrefix: 0
@@ -197,7 +197,21 @@ MonoBehaviour:
     saved: 1
     hasExplicitDefaultValue: 0
     m_overrideAnimatorDefaults: 0
-  - nameOrPrefix: FaceTrackingLimits
+  - nameOrPrefix: FT/Settings/DilationEmulation
+    remapTo: 
+    internalParameter: 0
+    isPrefix: 0
+    syncType: 3
+    localOnly: 0
+    bitWidth: 0
+    representation: 0
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    defaultValue: 1
+    saved: 1
+    hasExplicitDefaultValue: 1
+    m_overrideAnimatorDefaults: 0
+  - nameOrPrefix: FT/Settings/FaceTrackingLimits
     remapTo: 
     internalParameter: 0
     isPrefix: 0
@@ -325,6 +339,8 @@ MonoBehaviour:
   - rid: 9179390916931354773
   - rid: 9179390916931354774
   - rid: 9179390916931354775
+  - rid: 9179391171008397314
+  - rid: 9179391171008397315
   m_parameterBehaviors:
   - rid: 9179390916931354776
   - rid: 9179390916931354777
@@ -350,8 +366,8 @@ MonoBehaviour:
   - rid: 9179390916931354797
   - rid: 9179390916931354798
   - rid: 9179390916931354799
-  - rid: 9179390916931354800
   - rid: 9179390916931354801
+  - rid: 9179390916931354800
   - rid: 9179390916931354802
   - rid: 9179390916931354803
   - rid: 9179390916931354804
@@ -360,8 +376,6 @@ MonoBehaviour:
   - rid: 9179390916931354807
   - rid: 9179390916931354808
   - rid: 9179390916931354809
-  - rid: 9179390916931354810
-  - rid: 9179390916931354811
   - rid: 9179390916931354814
   - rid: 9179390916931354815
   - rid: 9179390916931354816
@@ -1454,7 +1468,7 @@ MonoBehaviour:
       type: {class: ModularAvatarNativeFT/BlendshapeSet, ns: nadena.dev.modular_avatar.core,
         asm: nadena.dev.modular-avatar.core}
       data:
-        m_name: EmulationDisabled
+        m_name: BrowEmulationDisabled
         m_defaultWeight: 1
         m_mappings:
         - m_inputName: EyeLookOutRight
@@ -1488,16 +1502,16 @@ MonoBehaviour:
           m_blendshapeName: 
           m_multiplier: 1
         - m_inputName: EyeDilationRight
-          m_blendshapeName: EyeDilation
+          m_blendshapeName: 
           m_multiplier: 1
         - m_inputName: EyeDilationLeft
-          m_blendshapeName: EyeDilation
+          m_blendshapeName: 
           m_multiplier: 1
         - m_inputName: EyeConstrictRight
-          m_blendshapeName: EyeConstrict
+          m_blendshapeName: 
           m_multiplier: 1
         - m_inputName: EyeConstrictLeft
-          m_blendshapeName: EyeConstrict
+          m_blendshapeName: 
           m_multiplier: 1
         - m_inputName: EyeSquintRight
           m_blendshapeName: 
@@ -1812,7 +1826,7 @@ MonoBehaviour:
       type: {class: ModularAvatarNativeFT/BlendshapeSet, ns: nadena.dev.modular_avatar.core,
         asm: nadena.dev.modular-avatar.core}
       data:
-        m_name: EmulationEnabled
+        m_name: BrowEmulationEnabled
         m_defaultWeight: 1
         m_mappings:
         - m_inputName: EyeLookOutRight
@@ -2270,7 +2284,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeDilation
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: DilationEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (MouthFrownLeft + MouthFrownRight) / 2 - (EyeWideLeft + EyeWideRight)
@@ -2284,7 +2298,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeConstrict
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: DilationEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: ' (EyeWideLeft + EyeWideRight) / 2 - (MouthFrownLeft + MouthFrownRight)
@@ -2298,7 +2312,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: BrowInnerUp
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (MouthFrownLeft + MouthFrownRight) / 2 - MouthClosed / 2 +
@@ -2311,7 +2325,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowInnerUpCorrective
-        m_weightBlendshapeSet: EmulationDisabled
+        m_weightBlendshapeSet: BrowEmulationDisabled
         m_combine: 4
         m_inputs: []
         m_expression: (BrowInnerUpLeft + BrowInnerUpRight) / 2 * (EyeClosedLeft +
@@ -2324,7 +2338,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowInnerUpCorrective
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: ((MouthFrownLeft + MouthFrownRight) / 2 - MouthClosed / 2 +
@@ -2338,7 +2352,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: BrowDownRight
-        m_weightBlendshapeSet: EmulationDisabled
+        m_weightBlendshapeSet: BrowEmulationDisabled
         m_combine: 4
         m_inputs: []
         m_expression: BrowLowererRight * 0.75 + BrowPinchRight * 0.25
@@ -2350,7 +2364,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: BrowDownLeft
-        m_weightBlendshapeSet: EmulationDisabled
+        m_weightBlendshapeSet: BrowEmulationDisabled
         m_combine: 4
         m_inputs: []
         m_expression: BrowLowererLeft * 0.75 + BrowPinchLeft * 0.25
@@ -2362,7 +2376,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: BrowDownRight
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (NoseSneerLeft + NoseSneerRight) / 2 + MouthRaiserLower + BrowLowererRight
@@ -2375,7 +2389,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: BrowDownLeft
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: MouthRaiserLower + (NoseSneerLeft + NoseSneerRight) / 2 + BrowLowererLeft
@@ -2388,7 +2402,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowDownCorrectiveRight
-        m_weightBlendshapeSet: EmulationDisabled
+        m_weightBlendshapeSet: BrowEmulationDisabled
         m_combine: 4
         m_inputs: []
         m_expression: (BrowLowererRight * 0.75 + BrowPinchRight * 0.25) * EyeClosedRight
@@ -2400,7 +2414,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowDownCorrectiveLeft
-        m_weightBlendshapeSet: EmulationDisabled
+        m_weightBlendshapeSet: BrowEmulationDisabled
         m_combine: 4
         m_inputs: []
         m_expression: (BrowLowererLeft * 0.75 + BrowPinchLeft * 0.25) * EyeClosedLeft
@@ -2412,7 +2426,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowDownCorrectiveRight
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (MouthRaiserLower + (NoseSneerLeft + NoseSneerRight) / 2 +
@@ -2425,7 +2439,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowDownCorrectiveLeft
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (MouthRaiserLower + (NoseSneerLeft + NoseSneerRight) / 2 +
@@ -2438,7 +2452,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: BrowOuterUpRight
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: EyeWideRight / 3 + BrowOuterUpRight
@@ -2450,7 +2464,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: BrowOuterUpLeft
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: EyeWideLeft / 3 + BrowOuterUpLeft
@@ -2462,7 +2476,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowOuterUpCorrectiveRight
-        m_weightBlendshapeSet: EmulationDisabled
+        m_weightBlendshapeSet: BrowEmulationDisabled
         m_combine: 4
         m_inputs: []
         m_expression: BrowOuterUpRight * EyeClosedRight
@@ -2474,7 +2488,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowOuterUpCorrectiveLeft
-        m_weightBlendshapeSet: EmulationDisabled
+        m_weightBlendshapeSet: BrowEmulationDisabled
         m_combine: 4
         m_inputs: []
         m_expression: BrowOuterUpLeft * EyeClosedLeft
@@ -2486,7 +2500,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowOuterUpCorrectiveRight
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (EyeWideRight / 3 + BrowOuterUpRight) * EyeClosedRight
@@ -2498,7 +2512,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: EyeClosedBrowOuterUpCorrectiveLeft
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: BrowEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (EyeWideLeft  / 3 + BrowOuterUpLeft) * EyeClosedLeft
@@ -2592,30 +2606,6 @@ MonoBehaviour:
         m_inputs: []
         m_expression: MouthLowerDownLeft * (1 - (LipFunnelUpperLeft + LipFunnelUpperRight
           + LipFunnelLowerLeft + LipFunnelLowerRight) / 4)
-    - rid: 9179390916931354810
-      type: {class: ModularAvatarNativeFT/ParameterBehavior, ns: nadena.dev.modular_avatar.core,
-        asm: nadena.dev.modular-avatar.core}
-      data:
-        m_target: 2
-        m_animatorParameter: 
-        m_targetBlendshapeSet: 
-        m_targetBlendshape: MouthSmileRight
-        m_weightBlendshapeSet: Unified Expressions
-        m_combine: 4
-        m_inputs: []
-        m_expression: MouthCornerPullRight * 0.8 + MouthCornerSlantRight * 0.2
-    - rid: 9179390916931354811
-      type: {class: ModularAvatarNativeFT/ParameterBehavior, ns: nadena.dev.modular_avatar.core,
-        asm: nadena.dev.modular-avatar.core}
-      data:
-        m_target: 2
-        m_animatorParameter: 
-        m_targetBlendshapeSet: 
-        m_targetBlendshape: MouthSmileLeft
-        m_weightBlendshapeSet: Unified Expressions
-        m_combine: 4
-        m_inputs: []
-        m_expression: MouthCornerPullLeft * 0.8 + MouthCornerSlantLeft * 0.2
     - rid: 9179390916931354814
       type: {class: ModularAvatarNativeFT/ParameterBehavior, ns: nadena.dev.modular_avatar.core,
         asm: nadena.dev.modular-avatar.core}
@@ -2754,6 +2744,722 @@ MonoBehaviour:
         m_combine: 4
         m_inputs: []
         m_expression: (TongueDown + TongueRight) / 2
+    - rid: 9179391171008397314
+      type: {class: ModularAvatarNativeFT/BlendshapeSet, ns: nadena.dev.modular_avatar.core,
+        asm: nadena.dev.modular-avatar.core}
+      data:
+        m_name: DilationEmulationDisabled
+        m_defaultWeight: 1
+        m_mappings:
+        - m_inputName: EyeLookOutRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookInRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookDownRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookOutLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookInLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookDownLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeClosedRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeClosedLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeDilationRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeDilationLeft
+          m_blendshapeName: EyeDilation
+          m_multiplier: 1
+        - m_inputName: EyeConstrictRight
+          m_blendshapeName: EyeDilation
+          m_multiplier: 1
+        - m_inputName: EyeConstrictLeft
+          m_blendshapeName: EyeConstrict
+          m_multiplier: 1
+        - m_inputName: EyeSquintRight
+          m_blendshapeName: EyeConstrict
+          m_multiplier: 1
+        - m_inputName: EyeSquintLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeWideRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeWideLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowPinchRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowPinchLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowLowererRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowLowererLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowInnerUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowInnerUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowOuterUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowOuterUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalDilationRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalDilationLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalConstrictRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalConstrictLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSquintRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSquintLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekPuffRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekPuffLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSuckRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSuckLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawOpen
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawForward
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawBackward
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawClench
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawMandibleRaise
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthClosed
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckCornerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckCornerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperDeepenRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperDeepenLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NoseSneerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NoseSneerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerDownRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerDownLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerPullRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerPullLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerSlantRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerSlantLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthFrownRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthFrownLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthStretchRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthStretchLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthDimpleRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthDimpleLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthRaiserUpper
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthRaiserLower
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthPressRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthPressLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthTightenerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthTightenerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueOut
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueUp
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueDown
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueRoll
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueBendDown
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueCurlUp
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueSquish
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueFlat
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueTwistRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueTwistLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: SoftPalateClose
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: ThroatSwallow
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NeckFlexRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NeckFlexLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_sil
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_pp
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ff
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_th
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_dd
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_kk
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ch
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ss
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_nn
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_rr
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_aa
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_e
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ih
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_oh
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ou
+          m_blendshapeName: 
+          m_multiplier: 1
+    - rid: 9179391171008397315
+      type: {class: ModularAvatarNativeFT/BlendshapeSet, ns: nadena.dev.modular_avatar.core,
+        asm: nadena.dev.modular-avatar.core}
+      data:
+        m_name: DilationEmulationEnabled
+        m_defaultWeight: 1
+        m_mappings:
+        - m_inputName: EyeLookOutRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookInRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookDownRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookOutLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookInLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeLookDownLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeClosedRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeClosedLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeDilationRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeDilationLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeConstrictRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeConstrictLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeSquintRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeSquintLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeWideRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: EyeWideLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowPinchRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowPinchLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowLowererRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowLowererLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowInnerUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowInnerUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowOuterUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: BrowOuterUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalDilationRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalDilationLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalConstrictRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NasalConstrictLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSquintRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSquintLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekPuffRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekPuffLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSuckRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: CheekSuckLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawOpen
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawForward
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawBackward
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawClench
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: JawMandibleRaise
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthClosed
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckCornerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipSuckCornerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipFunnelLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: LipPuckerLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperUpRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperUpLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperDeepenRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperDeepenLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NoseSneerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NoseSneerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerDownRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerDownLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthUpperLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthLowerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerPullRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerPullLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerSlantRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthCornerSlantLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthFrownRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthFrownLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthStretchRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthStretchLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthDimpleRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthDimpleLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthRaiserUpper
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthRaiserLower
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthPressRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthPressLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthTightenerRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: MouthTightenerLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueOut
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueUp
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueDown
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueRoll
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueBendDown
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueCurlUp
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueSquish
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueFlat
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueTwistRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: TongueTwistLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: SoftPalateClose
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: ThroatSwallow
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NeckFlexRight
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: NeckFlexLeft
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_sil
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_pp
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ff
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_th
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_dd
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_kk
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ch
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ss
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_nn
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_rr
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_aa
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_e
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ih
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_oh
+          m_blendshapeName: 
+          m_multiplier: 1
+        - m_inputName: Viseme_ou
+          m_blendshapeName: 
+          m_multiplier: 1
 --- !u!1001 &2120312377443324883
 PrefabInstance:
   m_ObjectHideFlags: 0

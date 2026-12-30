@@ -35,11 +35,22 @@ MonoBehaviour:
     subParameters:
     - name: FT/Settings/EyeSync
     labels: []
-  - name: Face Tracking Emulation
+  - name: Brow Emulation
     icon: {fileID: 2800000, guid: 5c79154d2d0845c4e86ad004fad9318c, type: 3}
     type: 102
     parameter:
-      name: FaceTrackingEmulation
+      name: FT/Settings/BrowEmulation
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: 
+    labels: []
+  - name: Dilation Emulation
+    icon: {fileID: 2800000, guid: 69a94ac8f0884fc4783eb8312a54cc34, type: 3}
+    type: 102
+    parameter:
+      name: FT/Settings/DilationEmulation
     value: 1
     style: 0
     subMenu: {fileID: 0}
@@ -50,7 +61,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: fc5d9820a8f6f91449415b5e51e1e451, type: 3}
     type: 102
     parameter:
-      name: FaceTrackingLimits
+      name: FT/Settings/FaceTrackingLimits
     value: 1
     style: 0
     subMenu: {fileID: 0}

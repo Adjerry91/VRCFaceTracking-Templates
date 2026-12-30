@@ -183,7 +183,7 @@ MonoBehaviour:
     saved: 0
     hasExplicitDefaultValue: 1
     m_overrideAnimatorDefaults: 0
-  - nameOrPrefix: FaceTrackingEmulation
+  - nameOrPrefix: FT/Settings/BrowEmulation
     remapTo: 
     internalParameter: 0
     isPrefix: 0
@@ -197,7 +197,21 @@ MonoBehaviour:
     saved: 1
     hasExplicitDefaultValue: 0
     m_overrideAnimatorDefaults: 0
-  - nameOrPrefix: FaceTrackingLimits
+  - nameOrPrefix: FT/Settings/DilationEmulation
+    remapTo: 
+    internalParameter: 0
+    isPrefix: 0
+    syncType: 3
+    localOnly: 0
+    bitWidth: 0
+    representation: 0
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    defaultValue: 1
+    saved: 1
+    hasExplicitDefaultValue: 1
+    m_overrideAnimatorDefaults: 0
+  - nameOrPrefix: FT/Settings/FaceTrackingLimits
     remapTo: 
     internalParameter: 0
     isPrefix: 0
@@ -1437,7 +1451,7 @@ MonoBehaviour:
       type: {class: ModularAvatarNativeFT/BlendshapeSet, ns: nadena.dev.modular_avatar.core,
         asm: nadena.dev.modular-avatar.core}
       data:
-        m_name: EmulationDisabled
+        m_name: DilationEmulationDisabled
         m_defaultWeight: 1
         m_mappings:
         - m_inputName: EyeLookOutRight
@@ -1795,7 +1809,7 @@ MonoBehaviour:
       type: {class: ModularAvatarNativeFT/BlendshapeSet, ns: nadena.dev.modular_avatar.core,
         asm: nadena.dev.modular-avatar.core}
       data:
-        m_name: EmulationEnabled
+        m_name: DilationEmulationEnabled
         m_defaultWeight: 1
         m_mappings:
         - m_inputName: EyeLookOutRight
@@ -2253,7 +2267,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: Eye_Right_Dilation
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: DilationEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (MouthFrownLeft + MouthFrownRight) / 2 - (EyeWideLeft + EyeWideRight)
@@ -2266,7 +2280,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: Eye_Left_Dilation
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: DilationEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: (MouthFrownLeft + MouthFrownRight) / 2 - (EyeWideLeft + EyeWideRight)
@@ -2279,7 +2293,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: Eye_Right_Constrict
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: DilationEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: ' (EyeWideLeft + EyeWideRight) / 2 - (MouthFrownLeft + MouthFrownRight)
@@ -2292,7 +2306,7 @@ MonoBehaviour:
         m_animatorParameter: 
         m_targetBlendshapeSet: 
         m_targetBlendshape: Eye_Left_Constrict
-        m_weightBlendshapeSet: EmulationEnabled
+        m_weightBlendshapeSet: DilationEmulationEnabled
         m_combine: 4
         m_inputs: []
         m_expression: ' (EyeWideLeft + EyeWideRight) / 2 - (MouthFrownLeft + MouthFrownRight)
