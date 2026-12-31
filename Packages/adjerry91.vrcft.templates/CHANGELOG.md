@@ -6,6 +6,9 @@
 ## [8.1.0-beta.1] - 2026-12-27
 - Modular Avatar native face tracking prefabs
 
+## [8.0.5] - 2026-12-27
+- Return missing EyeDilation and EyeConstrict animations used by deprecated animators
+
 ## [8.0.4] - 2026-12-27
 - Change mouth smile logic to directly from MouthCornerPull or MouthCornerSlant
 - Change to FacialExpressionsDisabled logic to save between worlds
