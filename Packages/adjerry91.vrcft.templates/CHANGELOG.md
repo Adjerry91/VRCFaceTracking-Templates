@@ -1,7 +1,8 @@
 # Changelog
 
-## [8.1.0-beta.2] - 2026-12-27
+## [8.1.0-beta.2] - 2026-12-31
 - Split emulation toggle to dilation and brow
+- Fix bug with blendshape link with MA debug prefabs
 
 ## [8.1.0-beta.1] - 2026-12-27
 - Modular Avatar native face tracking prefabs
